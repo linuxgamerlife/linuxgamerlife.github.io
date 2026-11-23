@@ -1,8 +1,8 @@
 {
-  "generated": "2026-11-20T12:57:24Z",
+  "generated": "2026-11-23T14:43:20Z",
   "meta": {
     "repos": 30,
-    "stars": 112,
+    "stars": 113,
     "forks": 14,
     "copr_projects": 11,
     "apps_packaged": 13,
@@ -154,7 +154,7 @@
         "RPM"
       ],
       "featured": false,
-      "stars": 1,
+      "stars": 2,
       "forks": 0,
       "updated": "2026-10-20",
       "repo_url": "https://github.com/linuxgamerlife/lgl-dnf-helper",
@@ -505,7 +505,7 @@
       "featured": false,
       "stars": 0,
       "forks": 0,
-      "updated": "2026-10-13",
+      "updated": "2026-11-22",
       "repo_url": "https://github.com/linuxgamerlife/docs",
       "copr": null
     },
