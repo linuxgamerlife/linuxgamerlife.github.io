@@ -1,8 +1,8 @@
 {
-  "generated": "2026-11-23T14:43:20Z",
+  "generated": "2026-11-25T14:27:03Z",
   "meta": {
     "repos": 30,
-    "stars": 113,
+    "stars": 112,
     "forks": 14,
     "copr_projects": 11,
     "apps_packaged": 13,
@@ -19,7 +19,7 @@
         "Installer"
       ],
       "featured": true,
-      "stars": 43,
+      "stars": 42,
       "forks": 5,
       "updated": "2026-11-08",
       "repo_url": "https://github.com/linuxgamerlife/lgl-system-loadout",
