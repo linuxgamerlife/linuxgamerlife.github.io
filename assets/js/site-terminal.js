@@ -10,7 +10,7 @@
   var out = bar.querySelector(".site-tty__out");
   if (!form || !input || !out) return;
 
-  var COMMANDS = ["help", "ls", "lsblk", "lspci", "clear", "theme", "cd", "about", "journey", "principles", "videos", "solus", "opensuse", "debian", "arch", "void", "nix", "nixos", "playtron", "regata", "regataos", "bazzite", "pika", "pikaos", "garuda", "nobara", "steam", "steamos", "cachy", "cachyos", "gentoo", "ubuntu", "wayland", "x11", "community", "projects", "toolkit", "launchcommands", "merch", "setup", "home", "discounts", "ai", "disclaimer", "tldr", "story", "contact", "statement", "mainmachine", "testmachine", "nsm", "macmini", "legal", "sudo", "rm", "mkdir", "pwd", "echo", "doas", "brave", "vivaldi", "helium", "zen", "firefox", "waterfox", "floorp", "whoami", "cat", "fastfetch", "vim", "nano", "shutdown", "reboot", "apt", "pacman", "dnf", "terminal", "man"]
+  var COMMANDS = ["help", "ls", "lsblk", "lspci", "clear", "theme", "cd", "about", "journey", "principles", "videos", "solus", "opensuse", "debian", "arch", "void", "nix", "nixos", "playtron", "regata", "regataos", "bazzite", "pika", "pikaos", "garuda", "nobara", "steam", "steamos", "cachy", "cachyos", "gentoo", "ubuntu", "wayland", "x11", "community", "projects", "toolkit", "launchcommands", "merch", "setup", "home", "discounts", "ai", "disclaimer", "tldr", "story", "contact", "statement", "mainmachine", "pc2", "pc3", "macmini", "legal", "punk", "sudo", "rm", "mkdir", "pwd", "echo", "doas", "brave", "vivaldi", "helium", "zen", "firefox", "waterfox", "floorp", "whoami", "cat", "fastfetch", "vim", "nano", "shutdown", "reboot", "apt", "pacman", "dnf", "terminal", "man"]
     .concat(Object.keys(window.LGLLinks || {}));
   var pendingSudo = false;
   var history = [];
@@ -113,7 +113,7 @@
     if (lower === "cat" || lower.indexOf("cat ") === 0) {
       var file = value.slice(4).trim();
       if (!file || file.toLowerCase() === "manifesto.txt") {
-        say("One gamer's journey from Windows to Linux\nI spent decades gaming on Windows, then moved everything to Linux in 2025.");
+        say("One gamer's journey from Windows to Linux\nI spent decades gaming on Windows, then moved my main setup to Linux in 2025.");
       } else {
         say("cat: " + file + ": No such file or directory");
       }

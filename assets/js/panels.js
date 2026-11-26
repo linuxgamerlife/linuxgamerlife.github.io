@@ -10,7 +10,7 @@
   var TEMPLATES = {
     about: [
       '<p class="tty-modal__cmd">$ cat about.txt</p>',
-      '<p class="tty-note">I have been a gamer for decades. In 2025 I left Windows behind and moved completely to Linux. I am not a Linux professional, and I am not a developer. I am learning as I go, picking up tips from others, and improving my setup along the way.</p>',
+      '<p class="tty-note">I have been a gamer for decades. In 2025 I moved my main setup to Linux. One Windows install remains on PC2 for games that do not run yet. I am not a Linux professional, and I am not a developer. I am learning as I go, picking up tips from others, and improving my setup along the way.</p>',
       '<p class="tty-links">',
       '<button type="button" class="tty-command" data-cmd="story">story</button> <span>/</span> ',
       '<button type="button" class="tty-command" data-cmd="ai">ai</button> <span>/</span> ',
@@ -76,8 +76,8 @@
     journey: [
       '<p class="tty-modal__cmd">$ cat journey.log</p>',
       '<div class="tty-row"><span class="tty-key">Before</span><div><h3>Three decades on Windows</h3><p>Gaming, tinkering and the odd fresh install, always with Windows underneath.</p></div></div>',
-      '<div class="tty-row"><span class="tty-key">2025</span><div><h3>The switch</h3><p>Left Windows behind completely. Not a dual boot, not a spare machine. Everything moved.</p></div></div>',
-      '<div class="tty-row"><span class="tty-key">Now</span><div><h3>Fedora and KineticWE</h3><p>Fedora as the base, KineticWE and Noctalia on Wayland, with a Mac around for the rare thing that still needs one.</p></div></div>',
+      '<div class="tty-row"><span class="tty-key">2025</span><div><h3>The switch</h3><p>Moved the main setup to Linux. One Windows install stayed on PC2 for the games that still need it.</p></div></div>',
+      '<div class="tty-row"><span class="tty-key">Now</span><div><h3>Fedora and KineticWE</h3><p>Fedora as the base, KineticWE and Noctalia on Wayland, PC2 streaming Windows-only games to PC1, and a Mac for the rare thing that still needs one.</p></div></div>',
       '<div class="tty-row"><span class="tty-key">Sharing</span><div><h3>Recording the process</h3><p>Videos about the wins, the mistakes, the games and the fixes. The tools are a side effect of solving my own problems.</p></div></div>',
       '<p class="tty-quote">I am learning as I go, picking up tips from others, and improving my setup along the way.</p>'
     ].join(""),
@@ -87,7 +87,7 @@
       '<p class="tty-note">I create Linux content with four goals in mind. These goals guide everything I do. They keep me focused and ensure the content I produce has purpose.</p>',
       '<ol class="tty-principles">',
       '<li><span>[01]</span><div><h3>Community</h3><p><strong>To build and support an amazing community of people interested in Linux as a gaming platform.</strong></p><p>Games and technology bring us together, but the community is what keeps it alive. I want to create a space where we can share what we have learned, support each other, and enjoy the journey together. A strong community means no one has to figure things out alone.</p></div></li>',
-      '<li><span>[02]</span><div><h3>Journey</h3><p><strong>To share my Linux journey with those looking to start their own.</strong></p><p>I have switched fully to Linux and want to show what that really looks like. The journey includes discoveries, mistakes, challenges, and fixes. By sharing my experiences, I hope to make the switch easier for others who are considering taking the same path.</p></div></li>',
+      '<li><span>[02]</span><div><h3>Journey</h3><p><strong>To share my Linux journey with those looking to start their own.</strong></p><p>I have switched my daily setup to Linux and want to show what that really looks like. The journey includes discoveries, mistakes, challenges, and fixes. By sharing my experiences, I hope to make the switch easier for others who are considering taking the same path.</p></div></li>',
       '<li><span>[03]</span><div><h3>Linux gaming</h3><p><strong>To be a voice for Linux gaming from the perspective of a new user.</strong></p><p>Linux gaming has come a long way, but the real experience includes both progress and problems. I want to explore that honestly, showing what works, what does not, and what Linux gaming is really like day to day.</p></div></li>',
       '<li><span>[04]</span><div><h3>Indie games</h3><p><strong>To support indie and AA developers through showcasing how well their games run on Linux.</strong></p><p>Many of the most creative and exciting games come from independent and mid-sized studios. By highlighting their work and giving them visibility, I hope to help more players discover great games while supporting developers who embrace Linux gamers.</p></div></li>',
       '</ol>',
@@ -500,35 +500,36 @@
       '</div>'
     ].join(""),
 
-    testmachine: [
+    pc2: [
       '<div class="machine-app">',
-      '<div class="machine-app__head"><span class="machine-app__badge" aria-hidden="true">PC2</span><div><p class="tty-modal__cmd">$ testmachine</p><h3>The test machine</h3><p class="machine-app__lede">An AM4 test bed used for testing, comparisons and the occasional game.</p></div></div>',
+      '<div class="machine-app__head"><span class="machine-app__badge" aria-hidden="true">PC2</span><div><p class="tty-modal__cmd">$ pc2</p><h3>The dual-boot machine</h3><p class="machine-app__lede">An AM4 build that dual-boots Fedora and Windows. Windows is kept for games that do not run on Linux yet, and those games stream to PC1 with Punktfunk over PyroWave.</p></div></div>',
       '<dl class="tty-facts">',
       '<div><dt>CPU</dt><dd>AMD Ryzen 7 5700X3D</dd></div>',
       '<div><dt>GPU</dt><dd>Radeon RX 9060 XT</dd></div>',
       '<div><dt>Memory</dt><dd>64 GB DDR4 3600</dd></div>',
       '<div><dt>Power</dt><dd>ASUS TUF 750W</dd></div>',
       '<div><dt>Platform</dt><dd>AM4</dd></div>',
-      '<div><dt>Role</dt><dd>Testing and comparisons</dd></div>',
+      '<div><dt>OS</dt><dd>Fedora + Windows</dd></div>',
+      '<div><dt>Role</dt><dd>Windows-only games, streamed to PC1</dd></div>',
       '</dl>',
-      '<p class="machine-app__tags"><span>AM4</span><span>RDNA 4</span><span>Test bed</span></p>',
+      '<p class="machine-app__tags"><span>AM4</span><span>Dual boot</span><span>Game streaming</span></p>',
       '<a class="btn btn--ghost btn--sm machine-app__link" href="mysetup.html#parts-title">Open in Setup</a>',
       '</div>'
     ].join(""),
 
-    nsm: [
+    pc3: [
       '<div class="machine-app">',
-      '<div class="machine-app__head"><span class="machine-app__badge" aria-hidden="true">NSM</span><div><p class="tty-modal__cmd">$ nsm</p><h3>The non-steam machine</h3><p class="machine-app__lede">My third build: an old-parts PC running SteamOS for couch gaming. Only Gaben can make a Steam Machine, so this is the NSM.</p></div></div>',
+      '<div class="machine-app__head"><span class="machine-app__badge" aria-hidden="true">PC3</span><div><p class="tty-modal__cmd">$ pc3</p><h3>The test machine</h3><p class="machine-app__lede">The old NSM build, now PC3: an old-parts PC used for distro testing, comparisons and the occasional couch session.</p></div></div>',
       '<dl class="tty-facts">',
-      '<div><dt>OS</dt><dd>SteamOS</dd></div>',
+      '<div><dt>OS</dt><dd>Whatever is under test</dd></div>',
       '<div><dt>CPU</dt><dd>AMD Ryzen 7 3800X</dd></div>',
       '<div><dt>GPU</dt><dd>Radeon RX 6600 XT</dd></div>',
       '<div><dt>Memory</dt><dd>32 GB DDR4</dd></div>',
       '<div><dt>Power</dt><dd>Corsair CX650</dd></div>',
-      '<div><dt>Role</dt><dd>Couch gaming</dd></div>',
+      '<div><dt>Role</dt><dd>Testing and comparisons</dd></div>',
       '</dl>',
-      '<p class="machine-app__tags"><span>SteamOS</span><span>1080p</span><span>Living room</span></p>',
-      '<a class="btn btn--ghost btn--sm machine-app__link" href="mysetup.html#nsm-title">Open in Setup</a>',
+      '<p class="machine-app__tags"><span>Test bed</span><span>1080p</span><span>AM4</span></p>',
+      '<a class="btn btn--ghost btn--sm machine-app__link" href="mysetup.html#pc3-title">Open in Setup</a>',
       '</div>'
     ].join(""),
 
@@ -557,13 +558,13 @@
       '<div><dt>Memory</dt><dd>64 GB</dd></div>',
       '<div><dt>Session</dt><dd>Wayland / KineticWE</dd></div>',
       '<div><dt>Shell</dt><dd>zsh / kitty</dd></div>',
-      '<div><dt>Machines</dt><dd>PC1 / PC2 / NSM / Mac mini</dd></div>',
+      '<div><dt>Machines</dt><dd>PC1 / PC2 / PC3 / Mac mini</dd></div>',
       '</dl>',
       '<p class="tty-links">',
       '<button type="button" class="tty-command" data-cmd="cd ~/setup">cd ~/setup</button> <span>/</span> ',
       '<button type="button" class="tty-command" data-cmd="mainmachine">mainmachine</button> <span>/</span> ',
-      '<button type="button" class="tty-command" data-cmd="testmachine">testmachine</button> <span>/</span> ',
-      '<button type="button" class="tty-command" data-cmd="nsm">nsm</button> <span>/</span> ',
+      '<button type="button" class="tty-command" data-cmd="pc2">pc2</button> <span>/</span> ',
+      '<button type="button" class="tty-command" data-cmd="pc3">pc3</button> <span>/</span> ',
       '<button type="button" class="tty-command" data-cmd="macmini">macmini</button>',
       '</p>'
     ].join(""),
@@ -589,14 +590,15 @@
     terminal: '<div class="tty-window__log" data-window-log aria-live="polite"></div>'
   };
 
-  var CONTENT = ["about", "journey", "principles", "videos", "solus", "opensuse", "debian", "arch", "void", "nixos", "playtron", "regataos", "bazzite", "pikaos", "garuda", "nobara", "steamos", "cachyos", "ubuntu", "wayland", "x11", "projects", "toolkit", "launchcommands", "merch", "setup", "mainmachine", "testmachine", "nsm", "macmini", "community", "contact", "discounts", "ai", "disclaimer", "tldr", "terminal"];
+  var CONTENT = ["about", "journey", "principles", "videos", "solus", "opensuse", "debian", "arch", "void", "nixos", "playtron", "regataos", "bazzite", "pikaos", "garuda", "nobara", "steamos", "cachyos", "ubuntu", "wayland", "x11", "projects", "toolkit", "launchcommands", "merch", "setup", "mainmachine", "pc2", "pc3", "macmini", "community", "contact", "discounts", "ai", "disclaimer", "tldr", "terminal"];
   var TITLES = { launchcommands: "launch commands" };
   var ALIASES = {
     story: "about",
     statement: "ai",
     legal: "disclaimer",
     pc1: "mainmachine",
-    pc2: "testmachine",
+    testmachine: "pc3",
+    nsm: "pc3",
     launch: "launchcommands",
     nix: "nixos",
     regata: "regataos",
@@ -1051,12 +1053,12 @@
   function complete(win) {
     if (!win) return;
     var commands = CONTENT.concat([
-      "tldr", "exit", "theme", "cd", "story", "contact", "statement", "mainmachine", "testmachine", "nsm", "macmini", "legal",
+      "tldr", "exit", "theme", "cd", "story", "contact", "statement", "mainmachine", "pc2", "pc3", "macmini", "legal",
       "help", "man", "ls", "lsblk", "lspci", "clear", "sudo", "rm", "mkdir", "pwd", "echo",
       "doas", "brave", "vivaldi", "helium", "zen", "firefox", "waterfox", "floorp",
       "solus", "opensuse", "debian", "arch", "void", "nix", "nixos",
       "playtron", "regata", "regataos", "bazzite", "pika", "pikaos", "garuda", "nobara", "steam", "steamos", "cachy", "cachyos", "gentoo", "ubuntu", "wayland", "x11",
-      "whoami", "cat", "fastfetch", "vim", "nano", "shutdown", "reboot", "apt", "pacman", "dnf", "terminal"
+      "whoami", "cat", "fastfetch", "vim", "nano", "shutdown", "reboot", "apt", "pacman", "dnf", "terminal", "punk"
     ]).concat(Object.keys(window.LGLLinks || {}));
     var result = window.LGLComplete(win.input.value, commands, Object.keys(window.LGLTheme.themes), win.completionState);
     if (!result) return;
@@ -1168,7 +1170,7 @@
     }
     if (name === "cat") {
       if (!argument || argument.toLowerCase() === "manifesto.txt") {
-        status(win, "One gamer's journey from Windows to Linux\nI spent decades gaming on Windows, then moved everything to Linux in 2025.");
+        status(win, "One gamer's journey from Windows to Linux\nI spent decades gaming on Windows, then moved my main setup to Linux in 2025.");
       } else {
         status(win, "cat: " + argument + ": No such file or directory");
       }
@@ -1219,12 +1221,12 @@
     }
     if (name === "help") {
       var items = CONTENT.concat([
-        "tldr", "exit", "theme", "cd", "story", "contact", "statement", "mainmachine", "testmachine", "nsm", "macmini", "legal",
+        "tldr", "exit", "theme", "cd", "story", "contact", "statement", "mainmachine", "pc2", "pc3", "macmini", "legal",
         "help", "man", "ls", "lsblk", "lspci", "clear", "sudo", "rm", "mkdir", "pwd", "echo",
         "doas", "brave", "vivaldi", "helium", "zen", "firefox", "waterfox", "floorp",
         "solus", "opensuse", "debian", "arch", "void", "nix", "nixos",
         "playtron", "regata", "regataos", "bazzite", "pika", "pikaos", "garuda", "nobara", "steam", "steamos", "cachy", "cachyos", "gentoo", "ubuntu", "wayland", "x11",
-        "whoami", "cat", "fastfetch", "vim", "nano", "shutdown", "reboot", "apt", "pacman", "dnf", "terminal"
+        "whoami", "cat", "fastfetch", "vim", "nano", "shutdown", "reboot", "apt", "pacman", "dnf", "terminal", "punk"
       ]);
       statusGrid(win, items.filter(function (item, index, all) { return all.indexOf(item) === index; }).sort());
       return;

@@ -170,7 +170,7 @@
       '<div class="kwe-now__body">' +
         '<div class="kwe-now__row"><span>PC1</span><span class="kwe-now__ok">online</span></div>' +
         '<div class="kwe-now__row"><span>Session</span><span>KineticWE · Wayland</span></div>' +
-        '<div class="kwe-now__row"><span>Setup</span><span>PC1 · PC2 · NSM · Mac mini</span></div>' +
+        '<div class="kwe-now__row"><span>Setup</span><span>PC1 · PC2 · PC3 · Mac mini</span></div>' +
         '<div class="kwe-now__row"><span>Toolkit</span><span><span data-stat="apps_packaged">' + apps + '</span> apps, one Copr repo</span></div>' +
       '</div>';
   }

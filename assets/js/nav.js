@@ -21,11 +21,12 @@
     contact: "about.html#contact",
     statement: "ai.html",
     mainmachine: "mysetup.html#mainpc-title",
-    testmachine: "mysetup.html#parts-title",
-    nsm: "mysetup.html#nsm-title",
+    testmachine: "mysetup.html#pc3-title",
+    nsm: "mysetup.html#pc3-title",
     macmini: "mysetup.html#mac-title",
     pc1: "mysetup.html#mainpc-title",
     pc2: "mysetup.html#parts-title",
+    pc3: "mysetup.html#pc3-title",
     legal: "about.html#disclaimer",
     "..": "index.html",
     ".": "index.html"
@@ -80,11 +81,12 @@
     finley: "https://www.youtube.com/@finleyardov",
     keychron: "https://www.keychron.com/?ref=linuxgamerlife",
     noctalia: "https://noctalia.dev/",
-    fedora: "https://fedoraproject.org/"
+    fedora: "https://fedoraproject.org/",
+    punk: "https://punktfunk.unom.io/"
   };
 
-  var PATHS = ["~/videos", "~/projects", "~/about", "~/principles", "~/community", "~/toolkit", "~/launchcommands", "~/setup", "~/mainmachine", "~/testmachine", "~/nsm", "~/macmini", "~/merch", "~/reddit", "~/ai", "~/disclaimer", "~/themes", "themes", "~", "home", "..", ".", "story", "contact", "discounts", "pc1", "pc2", "theblackdon", "finley", "keychron"];
-  var NAV_COMMANDS = ["./home", "./about", "./principles", "./videos", "./community", "./projects", "./toolkit", "./launchcommands", "./setup", "./mainmachine", "./testmachine", "./nsm", "./macmini", "./merch", "./youtube", "./twitch", "./kick", "./reddit"];
+  var PATHS = ["~/videos", "~/projects", "~/about", "~/principles", "~/community", "~/toolkit", "~/launchcommands", "~/setup", "~/mainmachine", "~/pc2", "~/pc3", "~/macmini", "~/merch", "~/reddit", "~/ai", "~/disclaimer", "~/themes", "themes", "~", "home", "..", ".", "story", "contact", "discounts", "pc1", "pc2", "pc3", "theblackdon", "finley", "keychron"];
+  var NAV_COMMANDS = ["./home", "./about", "./principles", "./videos", "./community", "./projects", "./toolkit", "./launchcommands", "./setup", "./mainmachine", "./pc2", "./pc3", "./macmini", "./merch", "./youtube", "./twitch", "./kick", "./reddit"];
 
   function commonPrefix(a, b) {
     var i = 0;
@@ -564,7 +566,8 @@
       summary: "follow the move from Windows to Linux",
       synopsis: "journey",
       description: [
-        "Opens the LGL journey app: the switch away from Windows in 2025, what changed day to day, and what is still being learned."
+        "Opens the LGL journey app: the switch of the main setup away from Windows in 2025, what changed day to day, and what is still being learned.",
+        "One Windows install remains on PC2 for games that do not run yet, and those games stream to PC1."
       ],
       seeAlso: "man about, man videos"
     },
@@ -629,9 +632,9 @@
       summary: "the machines, the desk and the gear",
       synopsis: "setup",
       description: [
-        "Opens the setup app: PC1, PC2, the NSM and the Mac mini, plus storage, peripherals and recommendations."
+        "Opens the setup app: PC1, the dual-boot PC2, the PC3 test machine and the Mac mini, plus storage, peripherals and recommendations."
       ],
-      seeAlso: "man mainmachine, man testmachine, man nsm, man macmini"
+      seeAlso: "man mainmachine, man pc2, man pc3, man macmini"
     },
     mainmachine: {
       name: "mainmachine",
@@ -642,24 +645,51 @@
       ],
       seeAlso: "man setup, mysetup.html#mainpc-title"
     },
+    pc2: {
+      name: "pc2",
+      summary: "PC2, the dual-boot game streamer",
+      synopsis: "pc2",
+      description: [
+        "Opens a focused app card for PC2: the Ryzen 7 5700X3D and RX 9060 XT build that dual-boots Fedora and Windows.",
+        "The Windows install exists for games that do not run on Linux yet, and those games stream to PC1 with Punktfunk over PyroWave."
+      ],
+      seeAlso: "man setup, man punk, mysetup.html#parts-title"
+    },
+    pc3: {
+      name: "pc3",
+      summary: "PC3, the test machine",
+      synopsis: "pc3",
+      description: [
+        "Opens a focused app card for PC3: the old NSM build, now an old-parts PC used for distro testing and comparisons."
+      ],
+      seeAlso: "man setup, mysetup.html#pc3-title"
+    },
     testmachine: {
       name: "testmachine",
-      summary: "PC2, the AM4 test machine",
+      summary: "legacy alias for PC3",
       synopsis: "testmachine",
       description: [
-        "Opens a focused app card for PC2: the Ryzen 7 5700X3D and RX 9060 XT machine used for testing and comparisons."
+        "Kept for old links. Opens the PC3 test machine."
       ],
-      seeAlso: "man setup, mysetup.html#parts-title"
+      seeAlso: "man pc3"
     },
     nsm: {
       name: "nsm",
-      summary: "the non-steam machine",
+      summary: "legacy alias for PC3",
       synopsis: "nsm",
       description: [
-        "Opens a focused app card for the NSM: an old-parts SteamOS PC built for couch gaming.",
-        "The name is a joke about Valve making the only real Steam Machine."
+        "The old NSM name now opens PC3, the test machine."
       ],
-      seeAlso: "man setup, mysetup.html#nsm-title"
+      seeAlso: "man pc3"
+    },
+    punk: {
+      name: "punk",
+      summary: "open the Punktfunk site",
+      synopsis: "punk",
+      description: [
+        "Opens the Punktfunk website, the streaming host used to send Windows-only games from PC2 to PC1."
+      ],
+      seeAlso: "man pc2"
     },
     macmini: {
       name: "macmini",
@@ -780,7 +810,6 @@
     statement: "ai",
     legal: "disclaimer",
     pc1: "mainmachine",
-    pc2: "testmachine",
     launch: "launchcommands",
     nix: "nixos",
     regata: "regataos",
