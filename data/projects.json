@@ -1,8 +1,8 @@
 {
-  "generated": "2026-11-30T15:31:52Z",
+  "generated": "2026-12-03T03:52:47Z",
   "meta": {
     "repos": 30,
-    "stars": 112,
+    "stars": 114,
     "forks": 14,
     "copr_projects": 11,
     "apps_packaged": 13,
@@ -173,7 +173,7 @@
         "Hardware"
       ],
       "featured": false,
-      "stars": 5,
+      "stars": 7,
       "forks": 0,
       "updated": "2026-09-06",
       "repo_url": "https://github.com/linuxgamerlife/lgl-keychron-helper",
