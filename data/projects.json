@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T03:52:47Z",
+  "generated": "2026-12-05T13:24:15Z",
   "meta": {
     "repos": 30,
     "stars": 114,
@@ -21,7 +21,7 @@
       "featured": true,
       "stars": 42,
       "forks": 5,
-      "updated": "2026-11-08",
+      "updated": "2026-12-05",
       "repo_url": "https://github.com/linuxgamerlife/lgl-system-loadout",
       "copr": {
         "project": "linuxgamerlife/lgl-toolkit",
@@ -100,7 +100,7 @@
       "featured": true,
       "stars": 0,
       "forks": 0,
-      "updated": "2026-11-15",
+      "updated": "2026-12-04",
       "repo_url": "https://github.com/linuxgamerlife/lgl-eacv2-checker",
       "copr": {
         "project": "linuxgamerlife/lgl-toolkit",
@@ -233,7 +233,7 @@
       "featured": true,
       "stars": 1,
       "forks": 0,
-      "updated": "2026-11-29",
+      "updated": "2026-12-04",
       "repo_url": "https://github.com/linuxgamerlife/lgl-games-launcher",
       "copr": {
         "project": "linuxgamerlife/lgl-toolkit",
