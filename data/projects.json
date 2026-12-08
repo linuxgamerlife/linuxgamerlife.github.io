@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-07T15:28:28Z",
+  "generated": "2026-12-08T15:32:26Z",
   "meta": {
     "repos": 31,
-    "stars": 115,
+    "stars": 117,
     "forks": 14,
     "copr_projects": 11,
     "apps_packaged": 13,
@@ -270,7 +270,7 @@
         "Wayland"
       ],
       "featured": false,
-      "stars": 11,
+      "stars": 12,
       "forks": 1,
       "updated": "2026-06-23",
       "repo_url": "https://github.com/linuxgamerlife/lgl-fednirinoc",
