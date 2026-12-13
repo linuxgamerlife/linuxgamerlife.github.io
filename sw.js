@@ -1,6 +1,6 @@
 /* Linux Gamer Life - offline shell and installability. */
 // Bump CACHE when you need to force a fresh offline cache.
-const CACHE = "lgl-v54";
+const CACHE = "lgl-v55";
 
 const CORE = [
   "/",
@@ -27,10 +27,10 @@ const CORE = [
   "/assets/js/terminal.js",
   "/assets/js/site-terminal.js",
   "/assets/js/site.js",
-  "/data/projects.js?v=fe710af0f5",
-  "/data/stats.js?v=fe710af0f5",
+  "/data/projects.js?v=98c86f08a6",
+  "/data/stats.js?v=98c86f08a6",
   "/data/launch-options.js",
-  "/data/supporters.js?v=fe710af0f5",
+  "/data/supporters.js?v=98c86f08a6",
   "/assets/fonts/inter-latin.woff2",
   "/assets/fonts/inter-latin-ext.woff2",
   "/assets/fonts/jetbrains-mono-latin.woff2",

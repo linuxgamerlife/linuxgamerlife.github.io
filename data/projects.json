@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-12T19:42:22Z",
+  "generated": "2026-12-13T19:08:41Z",
   "meta": {
     "repos": 31,
-    "stars": 119,
+    "stars": 120,
     "forks": 14,
     "copr_projects": 11,
     "apps_packaged": 13,
@@ -304,7 +304,7 @@
         "Script"
       ],
       "featured": false,
-      "stars": 2,
+      "stars": 3,
       "forks": 2,
       "updated": "2026-03-22",
       "repo_url": "https://github.com/linuxgamerlife/fedora-bootstrap-kde",
