@@ -1,6 +1,6 @@
 /* Linux Gamer Life - offline shell and installability. */
 // Bump CACHE when you need to force a fresh offline cache.
-const CACHE = "lgl-v55";
+const CACHE = "lgl-v56";
 
 const CORE = [
   "/",
@@ -118,11 +118,25 @@ const CORE = [
   "/assets/img/videos/wayland.jpg"
 ];
 
+// A 200 with an empty body (or a failed fetch) must never reach the cache.
+function isUsable(response) {
+  if (!response || response.status !== 200) return false;
+  return response.headers.get("content-length") !== "0";
+}
+
 self.addEventListener("install", (event) => {
   event.waitUntil(
     caches
       .open(CACHE)
-      .then((cache) => cache.addAll(CORE))
+      .then((cache) =>
+        Promise.all(
+          CORE.map((url) =>
+            fetch(url, { cache: "reload" })
+              .then((response) => (isUsable(response) ? cache.put(url, response) : undefined))
+              .catch(() => undefined)
+          )
+        )
+      )
       .then(() => self.skipWaiting())
   );
 });
@@ -149,7 +163,7 @@ self.addEventListener("fetch", (event) => {
   event.respondWith(
     fetch(request)
       .then((response) => {
-        if (response && response.status === 200) {
+        if (isUsable(response)) {
           const copy = response.clone();
           caches.open(CACHE).then((cache) => cache.put(request, copy));
         }
@@ -157,8 +171,12 @@ self.addEventListener("fetch", (event) => {
       })
       .catch(() =>
         caches.match(request).then((cached) => {
-          if (cached) return cached;
-          if (request.mode === "navigate") return caches.match("/index.html");
+          if (isUsable(cached)) return cached;
+          if (request.mode === "navigate") {
+            return caches
+              .match("/index.html")
+              .then((fallback) => (isUsable(fallback) ? fallback : Response.error()));
+          }
           return Response.error();
         })
       )
