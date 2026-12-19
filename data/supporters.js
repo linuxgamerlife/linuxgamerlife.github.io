@@ -2,406 +2,338 @@
 window.OVERLAY_DATA = {
   "youtube": [
     [
-      "anonymous",
-      "Channel Hero",
-      0.133333
-    ],
-    [
-      "MBC86xl",
-      "Channel Hero",
-      0.133333
-    ],
-    [
-      "Fabian",
-      "Channel Hero",
-      0.133333
-    ],
-    [
-      "Don",
-      "Channel Hero",
-      0.133333
-    ],
-    [
-      "Duinicar",
-      "Channel Hero",
-      0.133333
-    ],
-    [
-      "WENDEZ",
-      "Channel Hero",
-      0.133333
-    ],
-    [
-      "Bob",
-      "Channel Hero",
-      0.133333
-    ],
-    [
-      "Darcksage",
-      "Channel Hero",
-      0.133333
-    ],
-    [
-      "Emma",
-      "Channel Hero",
-      1.13333
-    ],
-    [
-      "Nishant",
-      "Channel Hero",
-      0.133333
-    ],
-    [
-      "Jay",
-      "Channel Hero",
-      0.366667
-    ],
-    [
-      "Jtadlock91",
-      "Channel Hero",
-      0.366667
-    ],
-    [
-      "CyberNinja005",
-      "Channel Hero",
-      0.366667
-    ],
-    [
-      "Jan",
-      "Channel Hero",
-      0.366667
-    ],
-    [
-      "donaIdtrumpjr",
-      "Channel Hero",
-      0.366667
-    ],
-    [
-      "kein Kommentar",
-      "Channel Hero",
-      0.366667
-    ],
-    [
-      "pawnuke",
-      "Channel Hero",
-      1.36667
-    ],
-    [
-      "MotoPoem",
-      "Channel Hero",
-      0.366667
-    ],
-    [
-      "BoltActionJackson",
-      "Channel Hero",
-      1.36667
-    ],
-    [
-      "Jonathan",
-      "Channel Hero",
-      0.366667
-    ],
-    [
-      "Mark",
-      "Channel Hero",
-      0.366667
-    ],
-    [
-      "JuggernautX",
-      "Channel Hero",
-      0.366667
-    ],
-    [
-      "Ian",
-      "Channel Hero",
-      0.366667
-    ],
-    [
-      "flippersauce",
-      "Channel Hero",
-      1.36667
-    ],
-    [
-      "Aditya",
-      "Channel Hero",
-      0.366667
-    ],
-    [
-      "Jason",
-      "Channel Hero",
-      0.366667
-    ],
-    [
-      "Sam",
-      "Channel Hero",
-      1.36667
-    ],
-    [
-      "iFlxy",
-      "Channel Hero",
-      0.366667
-    ],
-    [
-      "The King's Partner",
-      "Channel Hero",
-      0.366667
-    ],
-    [
       "LordM8Y",
-      "Channel Hero",
-      2.36667
+      "Channel Supporter",
+      3.06452
+    ],
+    [
+      "Kőszeghy",
+      "Channel Supporter",
+      0.0645161
+    ],
+    [
+      "Tree",
+      "Channel Supporter",
+      0.0645161
+    ],
+    [
+      "TheBlackDon",
+      "Channel Supporter",
+      7.16129
+    ],
+    [
+      "CodyWan",
+      "Channel Supporter",
+      0.548387
+    ],
+    [
+      "zerep",
+      "Channel Supporter",
+      0.9
+    ],
+    [
+      "Strawberry",
+      "Channel Supporter",
+      4.16129
     ],
     [
       "KingClawblazer",
       "Channel Superstar",
-      5.6129
-    ],
-    [
-      "Ariel",
-      "Channel Supporter",
-      0.806452
+      6.83333
     ],
     [
       "Jacqueline",
       "Channel Supporter",
-      6.06667
+      7.29032
     ],
     [
       "d3fynt",
       "Channel Superstar",
-      4.1
-    ],
-    [
-      "Ϟ༅:*RandyPinball*:༅Ϟ",
-      "Channel Supporter",
-      1.51613
+      5.32258
     ],
     [
       "TheLownoise",
       "Channel Hero",
-      2.67742
+      3.9
     ],
     [
       "Sharktooth",
       "Channel Supporter",
-      7.87097
+      9.09677
     ],
     [
       "Finley",
       "Channel Supporter",
-      3.54839
+      4.76667
     ],
     [
       "ertu",
       "Channel Supporter",
-      6.26667
+      7.48387
     ],
     [
       "Enormous Chunks",
       "Channel Supporter",
-      4.74194
+      5.96667
     ],
     [
       "Jensen",
       "Channel Supporter",
-      5.6129
+      6.83333
     ],
     [
       "warloc2k",
       "Channel Superstar",
-      6.54839
+      7.76667
     ],
     [
       "damnox",
       "Channel Supporter",
-      6.58065
+      7.8
     ],
     [
       "J. Tekk",
       "Channel Hero",
-      8.67742
-    ],
-    [
-      "Pingvizu",
-      "Channel Supporter",
-      8.67742
+      9.9
     ],
     [
       "Smitty",
       "Channel Supporter",
-      8.90323
+      10.129
     ],
     [
       "XeroLinux Official",
       "Channel Hero",
-      9.13333
+      10.3548
     ],
     [
       "inittux111",
       "Channel Hero",
-      9.13333
+      10.3548
     ],
     [
       "Moji",
       "Channel Hero",
-      9.58065
+      10.8
     ],
     [
       "WhenLogicDies",
       "Channel Supporter",
-      9.77419
+      11.0
     ]
   ],
   "twitch": [
     [
-      "warloc2k2",
+      "psoewish",
       "Tier 1",
-      3.0
+      4.0
     ],
     [
-      "d3fynt",
-      "Tier 3",
-      3.0
-    ],
-    [
-      "alvantages",
+      "maracftw",
       "Tier 1",
       1.0
     ],
     [
-      "kingclawblazer",
-      "Tier 3",
+      "slashmonkey",
+      "Tier 1",
       3.0
     ],
     [
-      "darthhypnos",
-      "Tier 1",
-      2.0
-    ],
-    [
-      "nightblood_alex",
-      "Tier 1",
-      1.0
-    ],
-    [
-      "f4b10_t4v4r35",
+      "virtuweb",
       "Tier 1",
       2.0
     ],
     [
       "theblack_don",
       "Tier 1",
-      3.0
+      4.0
     ],
     [
-      "yumkicc",
+      "techxero",
       "Tier 1",
       2.0
     ],
     [
-      "pokyiscool",
+      "ineroks_",
       "Tier 1",
       1.0
-    ],
-    [
-      "jensend6965",
-      "Tier 3",
-      3.0
-    ],
-    [
-      "etzweilergaming",
-      "Tier 1",
-      1.0
-    ],
-    [
-      "shadowmaxx122",
-      "Tier 1",
-      1.0
-    ],
-    [
-      "rodrigoparadav",
-      "Tier 1",
-      1.0
-    ],
-    [
-      "warloc2k2",
-      "Tier 3",
-      3.0
-    ],
-    [
-      "the_bob_project",
-      "Tier 1",
-      1.0
-    ],
-    [
-      "eternoreload",
-      "Tier 1",
-      1.0
-    ],
-    [
-      "noximus237",
-      "Tier 1",
-      1.0
-    ],
-    [
-      "psoewish",
-      "Tier 1",
-      3.0
-    ],
-    [
-      "deven25",
-      "Tier 1",
-      1.0
-    ],
-    [
-      "hopeprayer987",
-      "Tier 1",
-      1.0
-    ],
-    [
-      "d3phault",
-      "Tier 1",
-      1.0
-    ],
-    [
-      "enormouschunks",
-      "Tier 1",
-      1.0
-    ],
-    [
-      "thatgirl40",
-      "Tier 1",
-      1.0
-    ],
-    [
-      "smittyfiddy50",
-      "Tier 1",
-      4.0
     ],
     [
       "weecrag",
       "Tier 1",
-      3.0
+      4.0
     ],
     [
-      "slashmonkey",
+      "lepew_3d",
+      "Tier 1",
+      1.0
+    ],
+    [
+      "sukaiberu",
+      "Tier 1",
+      1.0
+    ],
+    [
+      "yumkicc",
+      "Tier 1",
+      4.0
+    ],
+    [
+      "frankl81",
+      "Tier 1",
+      1.0
+    ],
+    [
+      "chrstphglph",
+      "Tier 1",
+      1.0
+    ],
+    [
+      "illozz",
+      "Tier 1",
+      1.0
+    ],
+    [
+      "hadoukanen",
+      "Tier 1",
+      1.0
+    ],
+    [
+      "prodigyvoodoopc",
+      "Tier 1",
+      1.0
+    ],
+    [
+      "etzweilergaming",
       "Tier 1",
       2.0
     ],
     [
-      "muleyo",
+      "awais404",
+      "Tier 1",
+      1.0
+    ],
+    [
+      "rol4nd___",
+      "Tier 1",
+      1.0
+    ],
+    [
+      "hardmaninc",
+      "Tier 1",
+      1.0
+    ],
+    [
+      "dexmextex",
+      "Tier 1",
+      1.0
+    ],
+    [
+      "sebas_urosa",
+      "Tier 1",
+      1.0
+    ],
+    [
+      "ernest_penfold",
+      "Tier 1",
+      1.0
+    ],
+    [
+      "sevrian1984",
+      "Tier 1",
+      1.0
+    ],
+    [
+      "brother_day",
+      "Tier 1",
+      1.0
+    ],
+    [
+      "kingclawblazer",
+      "Tier 3",
+      5.0
+    ],
+    [
+      "jtekk1",
+      "Tier 1",
+      4.0
+    ],
+    [
+      "jensend6965",
+      "Tier 3",
+      4.0
+    ],
+    [
+      "floelohdf",
+      "Tier 1",
+      1.0
+    ],
+    [
+      "vanthaman180",
       "Tier 1",
       1.0
     ],
     [
       "tylorkenniston",
       "Tier 1",
-      3.0
+      4.0
     ],
     [
-      "jtekk1",
+      "shadowmaxx122",
       "Tier 1",
-      3.0
+      2.0
+    ],
+    [
+      "5up3ru53r",
+      "Tier 1",
+      1.0
+    ],
+    [
+      "finleyardov",
+      "Tier 1",
+      2.0
+    ],
+    [
+      "smittyfiddy50",
+      "Tier 1",
+      5.0
+    ],
+    [
+      "treeonlinux",
+      "Tier 1",
+      4.0
+    ],
+    [
+      "warloc2k2",
+      "Tier 3",
+      4.0
+    ],
+    [
+      "d3fynt",
+      "Tier 3",
+      4.0
+    ]
+  ],
+  "kick": [
+    [
+      "Smittyfiddy50",
+      "Member",
+      0.67967
+    ],
+    [
+      "TheBlackDon",
+      "Member",
+      0.682727
+    ],
+    [
+      "WeeCrag",
+      "Member",
+      0.68275
+    ],
+    [
+      "jensend6965",
+      "Member",
+      0.481283
     ]
   ]
 };
