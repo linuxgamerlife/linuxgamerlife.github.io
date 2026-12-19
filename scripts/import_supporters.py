@@ -86,7 +86,7 @@ def main() -> None:
         raise SystemExit(f"error: {source} not found")
 
     data = load_export(source)
-    for platform in ("youtube", "twitch"):
+    for platform in ("youtube", "twitch", "kick"):
         for row in data.get(platform, []):
             if row:
                 row[0] = display_name(row[0])
@@ -98,7 +98,7 @@ def main() -> None:
         encoding="utf-8",
     )
 
-    total = sum(len(data.get(platform, [])) for platform in ("youtube", "twitch"))
+    total = sum(len(data.get(platform, [])) for platform in ("youtube", "twitch", "kick"))
     print(f"wrote {TARGET.relative_to(ROOT)}: {total} supporters, names shortened")
     print(stamp_assets())
 

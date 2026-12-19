@@ -163,6 +163,9 @@
     (window.OVERLAY_DATA.twitch || []).forEach(function (row) {
       people.push({ name: row[0], tier: row[1], tenure: row[2], platform: "Twitch" });
     });
+    (window.OVERLAY_DATA.kick || []).forEach(function (row) {
+      people.push({ name: row[0], tier: row[1], tenure: row[2], platform: "Kick" });
+    });
 
     var groups = [
       { platform: "Twitch", tiers: ["Tier 3"], title: "Twitch Tier 3" },
@@ -170,12 +173,13 @@
       { platform: "YouTube", tiers: ["Channel Superstar"], title: "Channel Superstars" },
       { platform: "YouTube", tiers: ["Channel Hero"], title: "Channel Heroes" },
       { platform: "Twitch", tiers: ["Tier 1"], title: "Twitch Tier 1" },
-      { platform: "YouTube", tiers: ["Channel Supporter"], title: "Channel Supporters" }
+      { platform: "YouTube", tiers: ["Channel Supporter"], title: "Channel Supporters" },
+      { platform: "Kick", tiers: ["Member"], title: "Kick Members" }
     ];
 
     function tenure(person) {
       if (person.tenure == null) return "";
-      if (person.platform === "YouTube" && person.tenure < 1) {
+      if (person.tenure < 1) {
         var days = Math.max(1, Math.round(person.tenure * 30.44));
         return days + (days === 1 ? " day" : " days");
       }
@@ -188,8 +192,9 @@
         return person.platform === group.platform && group.tiers.indexOf(person.tier) !== -1;
       }).sort(function (a, b) { return b.tenure - a.tenure || a.name.localeCompare(b.name); });
       if (!members.length) return "";
+      var badge = { YouTube: "yt", Twitch: "tw", Kick: "kick" }[group.platform];
       return '<section class="supporter-group">' +
-        '<div class="supporter-group__head"><span class="supporter-platform supporter-platform--' + (group.platform === "YouTube" ? "yt" : "tw") + '">' + group.platform + "</span>" +
+        '<div class="supporter-group__head"><span class="supporter-platform supporter-platform--' + badge + '">' + group.platform + "</span>" +
         "<h3>" + group.title + '</h3><span class="line"></span><span class="supporter-group__count">' + members.length + "</span></div>" +
         '<div class="supporters">' + members.map(function (person) {
           return '<div class="supporter"><span class="supporter__name">' + esc(person.name) + '</span><span class="supporter__tenure">' + tenure(person) + "</span></div>";
@@ -201,8 +206,9 @@
     var totals = document.getElementById("supporter-totals");
     if (totals) {
       var yt = people.filter(function (p) { return p.platform === "YouTube"; }).length;
-      var tw = people.length - yt;
-      totals.innerHTML = "<span><b>" + people.length + "</b> supporters</span><span><b>" + yt + "</b> on YouTube</span><span><b>" + tw + "</b> on Twitch</span>";
+      var tw = people.filter(function (p) { return p.platform === "Twitch"; }).length;
+      var kick = people.filter(function (p) { return p.platform === "Kick"; }).length;
+      totals.innerHTML = "<span><b>" + people.length + "</b> supporters</span><span><b>" + yt + "</b> on YouTube</span><span><b>" + tw + "</b> on Twitch</span><span><b>" + kick + "</b> on Kick</span>";
     }
   }
 
