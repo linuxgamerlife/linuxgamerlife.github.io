@@ -485,7 +485,7 @@
     ctx.font = "800 32px " + p.fontSans;
     ctx.fillText("About My Setup", 360, 49);
 
-    var sub = "LINUX GAMER LIFE EDITION";
+    var sub = "LINUXGAMERLIFE EDITION";
     var tracking = 3.4;
     ctx.font = "600 11px " + p.fontMono;
     var tw = trackedWidth(ctx, sub, tracking);
@@ -1899,7 +1899,7 @@
         }
         return navigator.share({
           files: [file],
-          title: "About My Setup | Linux Gamer Life Edition",
+          title: "About My Setup | LINUXGAMERLIFE EDITION",
           text: "My Linux setup in 16 answers."
         });
       }).then(function () {

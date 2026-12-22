@@ -23,7 +23,7 @@ All files were retrieved on 2026-12-22. Icon-set sources are pinned to an exact 
 - v2.2 catalog notes: Favorite Distro removed; Second Favorite replaced by Alternative; Desktop Shell re-added with the v2 desktopShell catalog; no bars.
 - v2.2.1 catalog notes: Helium added to browsers; KWin added to WMs.
 - v2.2.2 catalog notes: PlayStation and Xbox added to devices, no version variants.
-- v2.2.3 catalog/rename note: renamed the builder to About My Setup (component, catalog and logos under `aboutmysetup/`); card subtitle is now Linux Gamer Life Edition; catalog entries unchanged.
+- v2.2.3 catalog/rename note: renamed the builder to About My Setup (component, catalog and logos under `aboutmysetup/`); card subtitle is now LINUXGAMERLIFE EDITION; catalog entries unchanged.
 - v2.2.4 catalog note: Nintendo added to devices; no version variants.
 
 ## Catalog counts
