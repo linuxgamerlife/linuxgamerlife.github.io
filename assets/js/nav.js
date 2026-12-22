@@ -10,7 +10,7 @@
     community: "community.html",
     projects: "projects.html",
     toolkit: "toolkit.html",
-    aboutmylinux: "aboutmylinux.html",
+    aboutmysetup: "aboutmysetup.html",
     launchcommands: "launchcommands.html",
     launch: "launchcommands.html",
     setup: "mysetup.html",
@@ -86,8 +86,8 @@
     punk: "https://punktfunk.unom.io/"
   };
 
-  var PATHS = ["~/videos", "~/projects", "~/about", "~/principles", "~/community", "~/toolkit", "~/aboutmylinux", "~/launchcommands", "~/setup", "~/mainmachine", "~/pc2", "~/pc3", "~/macmini", "~/merch", "~/reddit", "~/ai", "~/disclaimer", "~/themes", "themes", "~", "home", "..", ".", "story", "contact", "discounts", "pc1", "pc2", "pc3", "theblackdon", "finley", "keychron"];
-  var NAV_COMMANDS = ["./home", "./about", "./principles", "./videos", "./community", "./projects", "./toolkit", "./aboutmylinux", "./launchcommands", "./setup", "./mainmachine", "./pc2", "./pc3", "./macmini", "./merch", "./youtube", "./twitch", "./kick", "./reddit"];
+  var PATHS = ["~/videos", "~/projects", "~/about", "~/principles", "~/community", "~/toolkit", "~/aboutmysetup", "~/launchcommands", "~/setup", "~/mainmachine", "~/pc2", "~/pc3", "~/macmini", "~/merch", "~/reddit", "~/ai", "~/disclaimer", "~/themes", "themes", "~", "home", "..", ".", "story", "contact", "discounts", "pc1", "pc2", "pc3", "theblackdon", "finley", "keychron"];
+  var NAV_COMMANDS = ["./home", "./about", "./principles", "./videos", "./community", "./projects", "./toolkit", "./aboutmysetup", "./launchcommands", "./setup", "./mainmachine", "./pc2", "./pc3", "./macmini", "./merch", "./youtube", "./twitch", "./kick", "./reddit"];
 
   function commonPrefix(a, b) {
     var i = 0;
@@ -618,15 +618,15 @@
       ],
       seeAlso: "man projects, toolkit.html"
     },
-    aboutmylinux: {
-      name: "aboutmylinux",
-      summary: "create an About My Linux card to share your Linux story",
-      synopsis: "aboutmylinux",
+    aboutmysetup: {
+      name: "aboutmysetup",
+      summary: "create an About My Setup card to share your Linux story",
+      synopsis: "aboutmysetup",
       description: [
-        "Opens the About My Linux app: answer 16 questions about your Linux setup, build a 4 × 4 card and export it as a PNG.",
-        "Use cd ~/aboutmylinux or ./aboutmylinux for the full page."
+        "Opens the About My Setup app: answer 16 questions about your Linux setup, build a 4 × 4 card and export it as a PNG.",
+        "Use cd ~/aboutmysetup or ./aboutmysetup for the full page."
       ],
-      seeAlso: "man toolkit, aboutmylinux.html"
+      seeAlso: "man toolkit, aboutmysetup.html"
     },
     launchcommands: {
       name: "launchcommands",

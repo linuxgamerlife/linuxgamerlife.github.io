@@ -451,10 +451,10 @@
       '<p class="tty-more"><span class="tty__prompt">lgl@fedora:~$</span> <button type="button" class="tty-command" data-cmd="cd ~/toolkit">cd ~/toolkit</button> <span class="tty-comment"># install guide</span></p>'
     ].join(""),
 
-    aboutmylinux: [
-      '<p class="tty-modal__cmd">$ aboutmylinux</p>',
-      '<p class="tty-note">Build an About My Linux card in 16 answers: distros, desktop, daily tools, devices and phone OS. Add an optional username and export the 4 × 4 card as a PNG.</p>',
-      '<p class="tty-more"><span class="tty__prompt">lgl@fedora:~$</span> <button type="button" class="tty-command" data-cmd="cd ~/aboutmylinux">cd ~/aboutmylinux</button> <span class="tty-comment"># full page</span></p>'
+    aboutmysetup: [
+      '<p class="tty-modal__cmd">$ aboutmysetup</p>',
+      '<p class="tty-note">Build an About My Setup card in 16 answers: distros, desktop, daily tools, devices and phone OS. Add an optional username and export the 4 × 4 card as a PNG.</p>',
+      '<p class="tty-more"><span class="tty__prompt">lgl@fedora:~$</span> <button type="button" class="tty-command" data-cmd="cd ~/aboutmysetup">cd ~/aboutmysetup</button> <span class="tty-comment"># full page</span></p>'
     ].join(""),
 
     launchcommands: [
@@ -596,8 +596,8 @@
     terminal: '<div class="tty-window__log" data-window-log aria-live="polite"></div>'
   };
 
-  var CONTENT = ["about", "journey", "principles", "videos", "solus", "opensuse", "debian", "arch", "void", "nixos", "playtron", "regataos", "bazzite", "pikaos", "garuda", "nobara", "steamos", "cachyos", "ubuntu", "wayland", "x11", "projects", "toolkit", "aboutmylinux", "launchcommands", "merch", "setup", "mainmachine", "pc2", "pc3", "macmini", "community", "contact", "discounts", "ai", "disclaimer", "tldr", "terminal"];
-  var TITLES = { launchcommands: "launch commands", aboutmylinux: "about my linux" };
+  var CONTENT = ["about", "journey", "principles", "videos", "solus", "opensuse", "debian", "arch", "void", "nixos", "playtron", "regataos", "bazzite", "pikaos", "garuda", "nobara", "steamos", "cachyos", "ubuntu", "wayland", "x11", "projects", "toolkit", "aboutmysetup", "launchcommands", "merch", "setup", "mainmachine", "pc2", "pc3", "macmini", "community", "contact", "discounts", "ai", "disclaimer", "tldr", "terminal"];
+  var TITLES = { launchcommands: "launch commands", aboutmysetup: "about your setup" };
   var ALIASES = {
     story: "about",
     statement: "ai",
@@ -1242,7 +1242,7 @@
         status(win, Object.keys(window.LGLTheme.themes).join("  "));
         return;
       }
-      status(win, "about/  journey/  principles/  videos/  projects/  toolkit/  aboutmylinux/  launchcommands/  setup/  community/  contact/  discounts/\ntldr.txt  ai.txt  disclaimer.txt  themes/");
+      status(win, "about/  journey/  principles/  videos/  projects/  toolkit/  aboutmysetup/  launchcommands/  setup/  community/  contact/  discounts/\ntldr.txt  ai.txt  disclaimer.txt  themes/");
       return;
     }
     if (name === "lsblk") {

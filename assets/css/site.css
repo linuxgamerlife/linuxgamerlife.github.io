@@ -1952,10 +1952,10 @@ body[data-page="about"] .page-head::before { content: "LGL://TTY1  /  ~/about"; 
 body[data-page="about"] .page-head .container::before { content: "lgl@fedora:~$ cat about.txt"; }
 body[data-page="mysetup"] .page-head::before { content: "LGL://TTY1  /  ~/setup"; }
 body[data-page="mysetup"] .page-head .container::before { content: "lgl@fedora:~$ cat setup.txt"; }
-body[data-page="aboutmylinux"] .page-head::before { content: "LGL://TTY1  /  ~/aboutmylinux"; }
-body[data-page="aboutmylinux"] .page-head .container::before { content: "lgl@fedora:~$ ./aboutmylinux"; }
-body[data-page="aboutmylinux"] .kwe-page { overflow: clip; }
-body[data-page="aboutmylinux"] .aml { --aml-sticky-top: 75px; }
+body[data-page="aboutmysetup"] .page-head::before { content: "LGL://TTY1  /  ~/aboutmysetup"; }
+body[data-page="aboutmysetup"] .page-head .container::before { content: "lgl@fedora:~$ ./aboutmysetup"; }
+body[data-page="aboutmysetup"] .kwe-page { overflow: clip; }
+body[data-page="aboutmysetup"] .aml { --aml-sticky-top: 75px; }
 
 /* Shared content */
 .grad {

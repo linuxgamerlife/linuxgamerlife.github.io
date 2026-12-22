@@ -1,4 +1,4 @@
-/* About My Linux - portable component styles.
+/* About My Setup - portable component styles.
  * Everything is scoped under .aml. Host theme tokens are inherited through
  * --bg, --bg-2, --bg-3, --surface, --surface-2, --line, --line-strong,
  * --accent, --accent-2, --accent-3, --accent-soft, --ink, --muted, --faint,
@@ -482,6 +482,11 @@
   background: var(--aml-bg-2);
   box-shadow: 0 22px 46px -20px rgba(0, 0, 0, 0.9);
   text-align: left;
+}
+
+.aml .aml-combo__list--up {
+  top: auto;
+  bottom: calc(100% + 4px);
 }
 
 .aml .aml-option {

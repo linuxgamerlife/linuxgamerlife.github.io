@@ -8,7 +8,7 @@
     home: { title: "HOME", path: "~/" },
     projects: { title: "PROJECTS", path: "~/projects" },
     toolkit: { title: "TOOLKIT", path: "~/toolkit" },
-    aboutmylinux: { title: "ABOUT MY LINUX", path: "~/aboutmylinux" },
+    aboutmysetup: { title: "ABOUT MY SETUP", path: "~/aboutmysetup" },
     launchcommands: { title: "LAUNCH OPTIONS", path: "~/launchcommands" },
     videos: { title: "VIDEOS", path: "~/videos" },
     community: { title: "COMMUNITY", path: "~/community" },
@@ -22,7 +22,7 @@
     { page: "home", href: "index.html", label: "home" },
     { page: "projects", href: "projects.html", label: "projects" },
     { page: "toolkit", href: "toolkit.html", label: "toolkit" },
-    { page: "aboutmylinux", href: "aboutmylinux.html", label: "about my linux" },
+    { page: "aboutmysetup", href: "aboutmysetup.html", label: "about your setup" },
     { page: "launchcommands", href: "launchcommands.html", label: "launch" },
     { page: "videos", href: "videos.html", label: "videos" },
     { page: "mysetup", href: "mysetup.html", label: "setup" },
@@ -57,9 +57,9 @@
       icon: '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>'
     },
     {
-      page: "aboutmylinux",
-      href: "aboutmylinux.html",
-      label: "About My Linux",
+      page: "aboutmysetup",
+      href: "aboutmysetup.html",
+      label: "About your setup",
       icon: '<rect x="2" y="5" width="20" height="14" rx="2"/><circle cx="8" cy="12" r="2"/><path d="M14 10h4M14 14h4"/>'
     },
     {

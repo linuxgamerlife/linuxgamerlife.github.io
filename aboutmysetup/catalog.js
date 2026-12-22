@@ -1,4 +1,4 @@
-/* About My Linux - option catalog.
+/* About My Setup - option catalog.
  * Every built-in option points at a self-hosted logo under logos/.
  * Logo sources and processing are documented in SOURCES.md.
  */
@@ -6,7 +6,7 @@
   "use strict";
 
   window.AML_CATALOG = {
-    version: "2.2.0",
+    version: "2.2.4",
     fields: [
     { key: "currentDistro", label: "Current Distro", group: "distros", catalog: "distros", param: "aml-current-distro", index: 1 },
     { key: "alternative", label: "Alternative", group: "distros", catalog: "distros", param: "aml-alternative", index: 2 },
@@ -122,6 +122,7 @@
       { id: "i3", label: "i3", aliases: ["i3wm", "i3 WM"], logo: "logos/wm/i3.svg" },
       { id: "icewm", label: "IceWM", aliases: ["Ice WM"], logo: "logos/wm/icewm.svg" },
       { id: "kineticwe", label: "KineticWE", aliases: ["Kinetic WE", "Kinetic"], logo: "logos/desktop/kineticwe.png" },
+      { id: "kwin", label: "KWin", aliases: ["KDE KWin", "KWin WM", "KWin Wayland"], logo: "logos/wm/kwin.svg" },
       { id: "labwc", label: "Labwc", aliases: ["Labwc WM"], logo: "logos/wm/labwc.svg" },
       { id: "leftwm", label: "LeftWM", aliases: ["Left WM"], logo: "logos/wm/leftwm.svg" },
       { id: "niri", label: "niri", aliases: ["niri WM"], logo: "logos/wm/niri.svg" },
@@ -195,6 +196,7 @@
       { id: "firefox-arkenfox", label: "Firefox (Arkenfox)", aliases: ["Arkenfox", "Firefox Arkenfox", "arkenfox user.js"], logo: "logos/browser/firefox.svg" },
       { id: "floorp", label: "Floorp", aliases: ["Floorp browser"], logo: "logos/browser/floorp.svg" },
       { id: "google-chrome", label: "Google Chrome", aliases: ["Chrome"], logo: "logos/browser/google-chrome.svg" },
+      { id: "helium", label: "Helium", aliases: ["Helium Browser"], logo: "logos/browser/helium.svg" },
       { id: "librewolf", label: "LibreWolf", aliases: ["Libre Wolf"], logo: "logos/browser/librewolf.svg" },
       { id: "mullvad-browser", label: "Mullvad Browser", aliases: ["Mullvad"], logo: "logos/browser/mullvad-browser.svg" },
       { id: "opera", label: "Opera", aliases: ["Opera browser"], logo: "logos/browser/opera.svg" },
@@ -228,11 +230,14 @@
       { id: "legion", label: "Legion", aliases: ["Lenovo Legion", "Legion Go"], logo: "logos/device/legion.svg" },
       { id: "linux-pc", label: "Linux PC", aliases: ["Linux", "PC", "Tux"], logo: "logos/device/linux-pc.svg" },
       { id: "macbook", label: "MacBook", aliases: ["Mac Book", "Apple laptop"], logo: "logos/device/macbook.svg" },
+      { id: "nintendo", label: "Nintendo", aliases: ["Nintendo Switch", "Switch"], logo: "logos/device/nintendo.svg" },
+      { id: "playstation", label: "PlayStation", aliases: ["PS", "Sony PlayStation"], logo: "logos/device/playstation.svg" },
       { id: "raspberry-pi", label: "Raspberry Pi", aliases: ["Raspberry Pi 5", "RPI", "raspberrypi"], logo: "logos/device/raspberry-pi.svg" },
       { id: "rog-ally", label: "ROG Ally", aliases: ["ROG Ally X", "ASUS ROG Ally", "Ally"], logo: "logos/device/rog-ally.svg" },
       { id: "steam-deck", label: "Steam Deck", aliases: ["SteamDeck"], logo: "logos/device/steam-deck.svg" },
       { id: "thinkpad", label: "ThinkPad", aliases: ["Think Pad", "Lenovo ThinkPad"], logo: "logos/device/thinkpad.svg" },
-      { id: "windows-pc", label: "Windows PC", aliases: ["Windows", "Windows 11", "PC"], logo: "logos/device/windows-pc.svg" }
+      { id: "windows-pc", label: "Windows PC", aliases: ["Windows", "Windows 11", "PC"], logo: "logos/device/windows-pc.svg" },
+      { id: "xbox", label: "Xbox", aliases: ["Microsoft Xbox"], logo: "logos/device/xbox.svg" }
     ],
     "phoneOs": [
       { id: "e-os", label: "/e/OS", aliases: ["e/OS", "Murena", "e OS", "eos"], logo: "logos/phone-os/e-os.svg" },

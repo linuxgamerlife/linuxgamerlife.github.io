@@ -18,9 +18,13 @@ All files were retrieved on 2026-12-22. Icon-set sources are pinned to an exact 
 - Every SVG was scanned before shipping: no `<script>`, no inline event handlers, no `javascript:` URIs, no external `href`/`url()` references, no `<foreignObject>`, no `<!ENTITY>`, no `@import`, and no DOCTYPE/XML entity declarations. The only embedded resource is the self-contained base64 PNG inside the Dashboard Icons Ghostty SVG.
 - Every file was rendered on the dark card tile colour (`#141414`) in a contact sheet and inspected visually; renamed, recoloured or generated files were checked for legibility on dark.
 - Fedora was re-sourced from the official Fedora `fedora-logos` package after the earlier Dashboard Icons Fedora mark was identified as outdated. Alpine was switched from the black Dashboard Icons mark to the current Simple Icons `alpinelinux` mark with a dark-tile fill. Void, Ghostty and Mullvad Browser were compared against official references and confirmed current. The remaining Dashboard Icons (commit `a3b1928ca23e`, 2026-12-02) and Simple Icons 16.41.0 marks were reviewed visually in the contact sheet.
-- `aboutmylinux.js` resolves every built-in label/alias to an entry whose `logo` file exists; logo load failures fall back to a monogram and log an error.
+- `aboutmysetup.js` resolves every built-in label/alias to an entry whose `logo` file exists; logo load failures fall back to a monogram and log an error.
 - v2.1 catalog notes: Current Distro uses the Distros catalog; SteamOS uses the Dashboard Icons Steam icon-only mark; WildOS, KineticWE (Favorite DE and Favorite WM share `logos/desktop/kineticwe.png`), Umbriel, LGL Text Editor, File Manager and Phone OS remain in the catalog; every catalog array is sorted alphabetically by label.
 - v2.2 catalog notes: Favorite Distro removed; Second Favorite replaced by Alternative; Desktop Shell re-added with the v2 desktopShell catalog; no bars.
+- v2.2.1 catalog notes: Helium added to browsers; KWin added to WMs.
+- v2.2.2 catalog notes: PlayStation and Xbox added to devices, no version variants.
+- v2.2.3 catalog/rename note: renamed the builder to About My Setup (component, catalog and logos under `aboutmysetup/`); card subtitle is now Linux Gamer Life Edition; catalog entries unchanged.
+- v2.2.4 catalog note: Nintendo added to devices; no version variants.
 
 ## Catalog counts
 
@@ -29,14 +33,14 @@ All files were retrieved on 2026-12-22. Icon-set sources are pinned to an exact 
 | desktopShell | 9 |
 | distros | 32 |
 | desktop | 13 |
-| wm | 19 |
+| wm | 20 |
 | init | 6 |
 | shell | 11 |
 | terminal | 15 |
 | editor | 15 |
-| browser | 13 |
+| browser | 14 |
 | fileManager | 13 |
-| device | 14 |
+| device | 17 |
 | phoneOs | 10 |
 
 ## Logo files
@@ -51,6 +55,7 @@ All files were retrieved on 2026-12-22. Icon-set sources are pinned to an exact 
 | `logos/browser/firefox.svg` | Firefox, Firefox (Arkenfox) | Dashboard Icons, homarr-labs/dashboard-icons commit a3b1928ca23e (2026-12-02). URL: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23e/svg/firefox.svg | 2026-12-22 | none (kept as published) |
 | `logos/browser/floorp.svg` | Floorp | Dashboard Icons, homarr-labs/dashboard-icons commit a3b1928ca23e (2026-12-02). URL: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23e/svg/floorp.svg | 2026-12-22 | none (kept as published) |
 | `logos/browser/google-chrome.svg` | Google Chrome | Dashboard Icons, homarr-labs/dashboard-icons commit a3b1928ca23e (2026-12-02). URL: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23e/svg/google-chrome.svg | 2026-12-22 | none (kept as published) |
+| `logos/browser/helium.svg` | Helium | Official upstream: imputnet/helium @ f7282c5b0053ffb48c7c667fe41b9b680d3040cc (branch HEAD on 2026-12-22). URL: https://github.com/imputnet/helium/blob/f7282c5b0053ffb48c7c667fe41b9b680d3040cc/resources/branding/product_logo.svg | 2026-12-22 | none (kept as published) |
 | `logos/browser/librewolf.svg` | LibreWolf | Dashboard Icons, homarr-labs/dashboard-icons commit a3b1928ca23e (2026-12-02). URL: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23e/svg/librewolf.svg | 2026-12-22 | none (kept as published) |
 | `logos/browser/mullvad-browser.svg` | Mullvad Browser | Dashboard Icons, homarr-labs/dashboard-icons commit a3b1928ca23e (2026-12-02). URL: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23e/svg/mullvad-browser.svg | 2026-12-22 | none (kept as published) |
 | `logos/browser/opera.svg` | Opera | Dashboard Icons, homarr-labs/dashboard-icons commit a3b1928ca23e (2026-12-02). URL: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23e/svg/opera.svg | 2026-12-22 | none (kept as published) |
@@ -99,11 +104,14 @@ All files were retrieved on 2026-12-22. Icon-set sources are pinned to an exact 
 | `logos/device/legion.svg` | Legion | Original plain text wordmark SVG created for this project (last resort: no current official standalone mark was available in an accessible upstream repository) | 2026-12-22 | original vector wordmark text 'Legion', light ink fill #f2f2f2 |
 | `logos/device/linux-pc.svg` | Linux PC | Dashboard Icons, homarr-labs/dashboard-icons commit a3b1928ca23e (2026-12-02). URL: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23e/svg/linux.svg | 2026-12-22 | none (kept as published) |
 | `logos/device/macbook.svg` | MacBook | Original plain text wordmark SVG created for this project (last resort: no current official standalone mark was available in an accessible upstream repository) | 2026-12-22 | original vector wordmark text 'MacBook', light ink fill #f2f2f2 |
+| `logos/device/nintendo.svg` | Nintendo | Dashboard Icons, homarr-labs/dashboard-icons commit a3b1928ca23e (2026-12-02). URL: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23e/svg/nintendo-switch.svg | 2026-12-22 | none (kept as published) |
+| `logos/device/playstation.svg` | PlayStation | Dashboard Icons, homarr-labs/dashboard-icons commit a3b1928ca23e (2026-12-02). URL: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23e/svg/playstation.svg | 2026-12-22 | none (kept as published) |
 | `logos/device/raspberry-pi.svg` | Raspberry Pi | Dashboard Icons, homarr-labs/dashboard-icons commit a3b1928ca23e (2026-12-02). URL: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23e/svg/raspberry-pi.svg | 2026-12-22 | none (kept as published) |
 | `logos/device/rog-ally.svg` | ROG Ally | Dashboard Icons, homarr-labs/dashboard-icons commit a3b1928ca23e (2026-12-02). URL: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23e/svg/asus-rog.svg | 2026-12-22 | none (kept as published) |
 | `logos/device/steam-deck.svg` | Steam Deck | Simple Icons 16.41.0. URL: https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/steamdeck.svg | 2026-12-22 | monochrome SVG filled with brand colour #1a9fff |
 | `logos/device/thinkpad.svg` | ThinkPad | Simple Icons 16.41.0. URL: https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/thinkpad.svg | 2026-12-22 | monochrome SVG filled with brand colour #ee2624 |
 | `logos/device/windows-pc.svg` | Windows PC | Dashboard Icons, homarr-labs/dashboard-icons commit a3b1928ca23e (2026-12-02). URL: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23e/svg/windows-11.svg | 2026-12-22 | none (kept as published) |
+| `logos/device/xbox.svg` | Xbox | Dashboard Icons, homarr-labs/dashboard-icons commit a3b1928ca23e (2026-12-02). URL: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23e/svg/xbox.svg | 2026-12-22 | none (kept as published) |
 
 ### distros
 
@@ -253,6 +261,7 @@ All files were retrieved on 2026-12-22. Icon-set sources are pinned to an exact 
 | `logos/wm/hyprland.svg` | Hyprland | Dashboard Icons, homarr-labs/dashboard-icons commit a3b1928ca23e (2026-12-02). URL: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@a3b1928ca23e/svg/hyprland.svg | 2026-12-22 | none (kept as published) |
 | `logos/wm/i3.svg` | i3 | Simple Icons 16.41.0. URL: https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/i3.svg | 2026-12-22 | monochrome SVG filled with brand colour #52c0ff |
 | `logos/wm/icewm.svg` | IceWM | Original plain text wordmark SVG created for this project (last resort: no current official standalone mark was available in an accessible upstream repository) | 2026-12-22 | original vector wordmark text 'IceWM', light ink fill #f2f2f2 |
+| `logos/wm/kwin.svg` | KWin | Official upstream: KDE/kwin @ 0f419ac08bd43ad73eb9ff35e9282100119c8e45. URL: https://github.com/KDE/kwin/blob/0f419ac08bd43ad73eb9ff35e9282100119c8e45/data/icons/sc-apps-kwin.svgz | 2026-12-22 | decompressed from SVGZ; XML prolog, DOCTYPE, comments and editor metadata stripped; artwork unchanged |
 | `logos/wm/labwc.svg` | Labwc | Official upstream: labwc/labwc @ 907c695a543679a5bc781327ad2a775213ac5d29 (branch HEAD on 2026-12-22). URL: https://github.com/labwc/labwc/blob/907c695a543679a5bc781327ad2a775213ac5d29/data/labwc.svg | 2026-12-22 | unchanged |
 | `logos/wm/leftwm.svg` | LeftWM | Original plain text wordmark SVG created for this project (last resort: no current official standalone mark was available in an accessible upstream repository) | 2026-12-22 | original vector wordmark text 'LeftWM', light ink fill #f2f2f2 |
 | `logos/wm/niri.svg` | niri | Simple Icons 16.41.0. URL: https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/niri.svg | 2026-12-22 | monochrome SVG filled with brand colour #d55c44 |
@@ -266,8 +275,8 @@ All files were retrieved on 2026-12-22. Icon-set sources are pinned to an exact 
 
 ## Adding or changing an option
 
-1. Put the new local logo file under the matching folder in `aboutmylinux/logos/` (SVG preferred, transparent PNG accepted). Check that it reads well on the dark tile colour.
-2. Add an entry `{ id, label, aliases, logo }` to the right catalog in `aboutmylinux/catalog.js`. `aliases` drive both exact matching and search filtering.
+1. Put the new local logo file under the matching folder in `aboutmysetup/logos/` (SVG preferred, transparent PNG accepted). Check that it reads well on the dark tile colour.
+2. Add an entry `{ id, label, aliases, logo }` to the right catalog in `aboutmysetup/catalog.js`. `aliases` drive both exact matching and search filtering.
 3. Record the source URL, retrieval date, version or commit, and any processing in this file.
 4. Never hotlink a logo at runtime, never point an option at a missing file, and never reuse another brand's mark. If no official mark exists, an original plain text wordmark SVG is acceptable only when documented here.
 5. Re-run the project test page (or the contact-sheet check) to confirm every logo loads without console errors.

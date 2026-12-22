@@ -1,11 +1,11 @@
-/* About My Linux - card builder component.
+/* About My Setup - card builder component.
  * Plain JavaScript, no dependencies. Requires window.AML_CATALOG (catalog.js).
  */
 (function () {
   "use strict";
 
-  var VERSION = "2.2.0";
-  var DEFAULT_STORAGE_KEY = "lgl-aboutmylinux:v2";
+  var VERSION = "2.2.4";
+  var DEFAULT_STORAGE_KEY = "lgl-aboutmysetup:v2";
   var STORAGE_VERSION = 2;
   var MAX_LEN = 32;
   var MAX_LOGO_BYTES = 2 * 1024 * 1024;
@@ -22,7 +22,7 @@
   var CANVAS_H_FOOTER = 986;
   var FOOTER_Y = 916;
   var FOOTER_H = 52;
-  var EXPORT_NAME = "about-my-linux.png";
+  var EXPORT_NAME = "about-my-setup.png";
   var PROBE_PNG_B64 = "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNgYGBgAAAABQABeqhXUAAAAABJRU5ErkJggg==";
 
   var ACTIVE = [];
@@ -40,10 +40,10 @@
       var scripts = document.getElementsByTagName("script");
       for (var i = scripts.length - 1; i >= 0; i--) {
         var src = scripts[i].src || "";
-        if (/aboutmylinux\.js(?:[?#]|$)/.test(src)) return new URL(".", src).href;
+        if (/aboutmysetup\.js(?:[?#]|$)/.test(src)) return new URL(".", src).href;
       }
       var base = document.baseURI || (window.location && window.location.href) || "";
-      if (base) return new URL("aboutmylinux/", base).href;
+      if (base) return new URL("aboutmysetup/", base).href;
     } catch (e2) {}
     return "";
   })();
@@ -483,9 +483,9 @@
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
     ctx.font = "800 32px " + p.fontSans;
-    ctx.fillText("About My Linux", 360, 49);
+    ctx.fillText("About My Setup", 360, 49);
 
-    var sub = "LINUX EDITION";
+    var sub = "LINUX GAMER LIFE EDITION";
     var tracking = 3.4;
     ctx.font = "600 11px " + p.fontMono;
     var tw = trackedWidth(ctx, sub, tracking);
@@ -643,7 +643,7 @@
 
     var cat = getCatalog();
     if (!cat || !cat.fields || !cat.catalogs) {
-      throw new Error("LGLAboutMe: window.AML_CATALOG is missing. Load catalog.js before aboutmylinux.js.");
+      throw new Error("LGLAboutMe: window.AML_CATALOG is missing. Load catalog.js before aboutmysetup.js.");
     }
     options = options || {};
 
@@ -1053,6 +1053,8 @@
       ui.items = [];
       ui.activeIndex = -1;
       ui.listEl.hidden = true;
+      ui.listEl.classList.remove("aml-combo__list--up");
+      ui.listEl.style.maxHeight = "";
       while (ui.listEl.firstChild) ui.listEl.removeChild(ui.listEl.firstChild);
       ui.input.setAttribute("aria-expanded", "false");
       ui.input.removeAttribute("aria-activedescendant");
@@ -1070,6 +1072,38 @@
       return items;
     }
 
+    function positionList(ui) {
+      var list = ui.listEl;
+      list.classList.remove("aml-combo__list--up");
+      list.style.maxHeight = "";
+      if (!ui.open || list.hidden || !ui.items.length) return;
+
+      var top = 0;
+      var bottom = window.innerHeight || document.documentElement.clientHeight || 0;
+      var node = ui.comboEl.parentNode;
+      while (node && node.nodeType === 1) {
+        var style = window.getComputedStyle(node);
+        var clips = (style.overflow && style.overflow !== "visible") ||
+          (style.overflowX && style.overflowX !== "visible") ||
+          (style.overflowY && style.overflowY !== "visible");
+        if (clips) {
+          var rect = node.getBoundingClientRect();
+          if (rect.top > top) top = rect.top;
+          if (rect.bottom < bottom) bottom = rect.bottom;
+        }
+        node = node.parentNode;
+      }
+
+      var combo = ui.comboEl.getBoundingClientRect();
+      var desired = Math.min(270, list.scrollHeight);
+      var below = Math.max(0, bottom - combo.bottom - 4);
+      var above = Math.max(0, combo.top - top - 4);
+      var up = desired > below && above > below;
+      if (up) list.classList.add("aml-combo__list--up");
+      var available = up ? above : below;
+      list.style.maxHeight = Math.max(80, Math.min(270, available)) + "px";
+    }
+
     function renderList(ui, items, activeIndex) {
       var field = ui.field;
       var fs = fieldState[field.key];
@@ -1078,6 +1112,7 @@
       if (!items.length) {
         ui.activeIndex = -1;
         ui.input.removeAttribute("aria-activedescendant");
+        positionList(ui);
         return;
       }
       if (activeIndex >= items.length) activeIndex = items.length - 1;
@@ -1105,6 +1140,7 @@
         })(i);
         ui.listEl.appendChild(li);
       }
+      positionList(ui);
       if (activeIndex >= 0) setActive(ui, activeIndex, true);
       else ui.input.removeAttribute("aria-activedescendant");
     }
@@ -1181,7 +1217,7 @@
       }
       inst.countEl.textContent = count + " / " + nFields + " answered";
       var dims = "1440 \u00D7 " + exportPixelHeight();
-      var label = "About My Linux card preview (" + dims + " PNG). " + parts.join(". ") + ".";
+      var label = "About My Setup card preview (" + dims + " PNG). " + parts.join(". ") + ".";
       if (usernameState.raw) label += " Username: @" + usernameState.raw + ".";
       inst.canvas.setAttribute("aria-label", label);
       updatePreviewMeta();
@@ -1462,8 +1498,8 @@
 
     var top = el("div", "aml__top");
     var titleWrap = el("div", "aml__title-wrap");
-    titleWrap.appendChild(el("span", "aml__kicker", "LGL://TOOLS / ABOUT MY LINUX"));
-    var heading = el("h2", "aml__title", "About My Linux Builder");
+    titleWrap.appendChild(el("span", "aml__kicker", "LGL://TOOLS / ABOUT MY SETUP"));
+    var heading = el("h2", "aml__title", "About My Setup Builder");
     titleWrap.appendChild(heading);
     top.appendChild(titleWrap);
 
@@ -1549,7 +1585,7 @@
     canvas.width = DESIGN * SCALE;
     canvas.height = CANVAS_H_BASE * SCALE;
     canvas.setAttribute("role", "img");
-    canvas.setAttribute("aria-label", "About My Linux card preview.");
+    canvas.setAttribute("aria-label", "About My Setup card preview.");
     canvasWrap.appendChild(canvas);
     pbody.appendChild(canvasWrap);
 
@@ -1777,9 +1813,9 @@
 
     function toBlob() {
       return new Promise(function (resolve, reject) {
-        if (destroyed) { reject(new Error("This About My Linux builder has been destroyed.")); return; }
+        if (destroyed) { reject(new Error("This About My Setup builder has been destroyed.")); return; }
         Promise.all([waitForFonts(), waitForCurrentLogos()]).then(function () {
-          if (destroyed) { reject(new Error("This About My Linux builder has been destroyed.")); return; }
+          if (destroyed) { reject(new Error("This About My Setup builder has been destroyed.")); return; }
           try {
             draw();
             try {
@@ -1863,7 +1899,7 @@
         }
         return navigator.share({
           files: [file],
-          title: "About My Linux | Linux Edition",
+          title: "About My Setup | Linux Gamer Life Edition",
           text: "My Linux setup in 16 answers."
         });
       }).then(function () {
