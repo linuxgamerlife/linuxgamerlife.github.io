@@ -9,7 +9,7 @@
 
   var COMMANDS = [
     "about", "journey", "principles", "videos", "solus", "opensuse", "debian", "arch", "void", "nix", "nixos", "playtron", "regata", "regataos", "bazzite", "pika", "pikaos", "garuda", "nobara", "steam", "steamos", "cachy", "cachyos", "gentoo", "ubuntu", "wayland", "x11", "projects",
-    "toolkit", "launchcommands", "merch", "setup", "community", "discounts", "ai", "disclaimer", "tldr",
+    "toolkit", "aboutmylinux", "launchcommands", "merch", "setup", "community", "discounts", "ai", "disclaimer", "tldr",
     "story", "contact", "reddit", "statement", "mainmachine", "pc2", "pc3", "macmini", "legal", "punk",
     "doas", "brave", "vivaldi", "helium", "zen", "firefox", "waterfox", "floorp",
     "ls", "lsblk", "lspci", "fastfetch", "theme", "terminal", "clear", "exit", "help", "man"
@@ -318,7 +318,7 @@
           line(Object.keys(themeApi.themes).join("  "));
           break;
         }
-        line("about/  journey/  principles/  videos/  projects/  toolkit/  launchcommands/  merch/  setup/  community/  contact/  discounts/");
+        line("about/  journey/  principles/  videos/  projects/  toolkit/  aboutmylinux/  launchcommands/  merch/  setup/  community/  contact/  discounts/");
         line("ai.txt  disclaimer.txt  tldr.txt  manifesto.txt  themes/");
         break;
 

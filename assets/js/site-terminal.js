@@ -10,7 +10,7 @@
   var out = bar.querySelector(".site-tty__out");
   if (!form || !input || !out) return;
 
-  var COMMANDS = ["help", "ls", "lsblk", "lspci", "clear", "theme", "cd", "about", "journey", "principles", "videos", "solus", "opensuse", "debian", "arch", "void", "nix", "nixos", "playtron", "regata", "regataos", "bazzite", "pika", "pikaos", "garuda", "nobara", "steam", "steamos", "cachy", "cachyos", "gentoo", "ubuntu", "wayland", "x11", "community", "projects", "toolkit", "launchcommands", "merch", "setup", "home", "discounts", "ai", "disclaimer", "tldr", "story", "contact", "statement", "mainmachine", "pc2", "pc3", "macmini", "legal", "punk", "sudo", "rm", "mkdir", "pwd", "echo", "doas", "brave", "vivaldi", "helium", "zen", "firefox", "waterfox", "floorp", "whoami", "cat", "fastfetch", "vim", "nano", "shutdown", "reboot", "apt", "pacman", "dnf", "terminal", "man"]
+  var COMMANDS = ["help", "ls", "lsblk", "lspci", "clear", "theme", "cd", "about", "journey", "principles", "videos", "solus", "opensuse", "debian", "arch", "void", "nix", "nixos", "playtron", "regata", "regataos", "bazzite", "pika", "pikaos", "garuda", "nobara", "steam", "steamos", "cachy", "cachyos", "gentoo", "ubuntu", "wayland", "x11", "community", "projects", "toolkit", "aboutmylinux", "launchcommands", "merch", "setup", "home", "discounts", "ai", "disclaimer", "tldr", "story", "contact", "statement", "mainmachine", "pc2", "pc3", "macmini", "legal", "punk", "sudo", "rm", "mkdir", "pwd", "echo", "doas", "brave", "vivaldi", "helium", "zen", "firefox", "waterfox", "floorp", "whoami", "cat", "fastfetch", "vim", "nano", "shutdown", "reboot", "apt", "pacman", "dnf", "terminal", "man"]
     .concat(Object.keys(window.LGLLinks || {}));
   var pendingSudo = false;
   var history = [];
@@ -162,7 +162,7 @@
         say(Object.keys(window.LGLTheme.themes).join("  "));
         return;
       }
-      say("about/  journey/  principles/  videos/  community/  projects/  toolkit/  launchcommands/  merch/  setup/  contact/  discounts/\nai.txt  disclaimer.txt  tldr.txt  themes/");
+      say("about/  journey/  principles/  videos/  community/  projects/  toolkit/  aboutmylinux/  launchcommands/  merch/  setup/  contact/  discounts/\nai.txt  disclaimer.txt  tldr.txt  themes/");
       return;
     }
     if (lower === "lsblk") {

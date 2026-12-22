@@ -1,0 +1,10 @@
+<svg width="86.000427" height="26.00013" version="1.1" viewBox="0 0 86.000427 26.00013" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(-69.302136,-1094.0639)">
+    <g transform="matrix(2.00001,0,0,2.00001,-4358.02,-5676.01)" style="stroke-width:0.499998">
+      <path d="m 2213.65,3385.02 v 13 h 5 v -2 h -3 v -9 h 3 v -2 z" style="color:#000000;font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-feature-settings:normal;text-indent:0;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#000000;text-transform:none;text-orientation:mixed;dominant-baseline:auto;white-space:normal;shape-padding:0;isolation:auto;mix-blend-mode:normal;solid-color:#000000;color-rendering:auto;image-rendering:auto;shape-rendering:auto"/>
+      <path d="m 2251.65,3385.02 v 2 h 3 v 9 h -3 v 2 h 5 v -13 z" style="color:#000000;font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-feature-settings:normal;text-indent:0;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#000000;text-transform:none;text-orientation:mixed;dominant-baseline:auto;white-space:normal;shape-padding:0;isolation:auto;mix-blend-mode:normal;solid-color:#000000;color-rendering:auto;image-rendering:auto;shape-rendering:auto"/>
+      <path d="m 2237.65,3391.52 8,-4.5 v 9 z" style="fill:#33d17a"/>
+      <circle cx="2229.1499" cy="3391.52" r="4.49998" style="fill:#33d17a"/>
+    </g>
+  </g>
+</svg>

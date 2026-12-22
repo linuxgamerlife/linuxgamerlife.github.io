@@ -10,6 +10,7 @@
     community: "community.html",
     projects: "projects.html",
     toolkit: "toolkit.html",
+    aboutmylinux: "aboutmylinux.html",
     launchcommands: "launchcommands.html",
     launch: "launchcommands.html",
     setup: "mysetup.html",
@@ -85,8 +86,8 @@
     punk: "https://punktfunk.unom.io/"
   };
 
-  var PATHS = ["~/videos", "~/projects", "~/about", "~/principles", "~/community", "~/toolkit", "~/launchcommands", "~/setup", "~/mainmachine", "~/pc2", "~/pc3", "~/macmini", "~/merch", "~/reddit", "~/ai", "~/disclaimer", "~/themes", "themes", "~", "home", "..", ".", "story", "contact", "discounts", "pc1", "pc2", "pc3", "theblackdon", "finley", "keychron"];
-  var NAV_COMMANDS = ["./home", "./about", "./principles", "./videos", "./community", "./projects", "./toolkit", "./launchcommands", "./setup", "./mainmachine", "./pc2", "./pc3", "./macmini", "./merch", "./youtube", "./twitch", "./kick", "./reddit"];
+  var PATHS = ["~/videos", "~/projects", "~/about", "~/principles", "~/community", "~/toolkit", "~/aboutmylinux", "~/launchcommands", "~/setup", "~/mainmachine", "~/pc2", "~/pc3", "~/macmini", "~/merch", "~/reddit", "~/ai", "~/disclaimer", "~/themes", "themes", "~", "home", "..", ".", "story", "contact", "discounts", "pc1", "pc2", "pc3", "theblackdon", "finley", "keychron"];
+  var NAV_COMMANDS = ["./home", "./about", "./principles", "./videos", "./community", "./projects", "./toolkit", "./aboutmylinux", "./launchcommands", "./setup", "./mainmachine", "./pc2", "./pc3", "./macmini", "./merch", "./youtube", "./twitch", "./kick", "./reddit"];
 
   function commonPrefix(a, b) {
     var i = 0;
@@ -616,6 +617,16 @@
         "Opens the toolkit install guide. One Copr repository provides the colour picker, emoji picker, wallpaper editor, DNF helper, scheduler and power profile manager."
       ],
       seeAlso: "man projects, toolkit.html"
+    },
+    aboutmylinux: {
+      name: "aboutmylinux",
+      summary: "create an About My Linux card to share your Linux story",
+      synopsis: "aboutmylinux",
+      description: [
+        "Opens the About My Linux app: answer 16 questions about your Linux setup, build a 4 × 4 card and export it as a PNG.",
+        "Use cd ~/aboutmylinux or ./aboutmylinux for the full page."
+      ],
+      seeAlso: "man toolkit, aboutmylinux.html"
     },
     launchcommands: {
       name: "launchcommands",
