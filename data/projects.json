@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-18T10:36:07Z",
+  "generated": "2026-12-24T11:32:33Z",
   "meta": {
     "repos": 31,
-    "stars": 122,
+    "stars": 124,
     "forks": 15,
     "copr_projects": 11,
     "apps_packaged": 13,
@@ -61,7 +61,7 @@
       "featured": true,
       "stars": 16,
       "forks": 2,
-      "updated": "2026-11-19",
+      "updated": "2026-12-23",
       "repo_url": "https://github.com/linuxgamerlife/lgl-papercutter",
       "copr": {
         "project": "linuxgamerlife/lgl-toolkit",
@@ -118,7 +118,7 @@
       "featured": false,
       "stars": 0,
       "forks": 0,
-      "updated": "2026-10-20",
+      "updated": "2026-12-23",
       "repo_url": "https://github.com/linuxgamerlife/lgl-colour-picker",
       "copr": {
         "project": "linuxgamerlife/lgl-toolkit",
@@ -173,7 +173,7 @@
         "Hardware"
       ],
       "featured": false,
-      "stars": 8,
+      "stars": 9,
       "forks": 0,
       "updated": "2026-09-06",
       "repo_url": "https://github.com/linuxgamerlife/lgl-keychron-helper",
@@ -454,7 +454,7 @@
         "Assets"
       ],
       "featured": false,
-      "stars": 7,
+      "stars": 8,
       "forks": 1,
       "updated": "2026-12-08",
       "repo_url": "https://github.com/linuxgamerlife/Wallpapers",
